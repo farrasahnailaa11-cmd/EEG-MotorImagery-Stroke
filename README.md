@@ -41,19 +41,19 @@ Tanpa dataset, aplikasi tetap bisa dicoba lewat tombol **Pakai data simulasi**.
 
 ## Alur aplikasi (11 tahap)
 
-| Tahap | Nama | Isi | Penanggung jawab |
-| --- | --- | --- | --- |
-| 1 | Unggah data | Membaca sinyal EEG (.edf) dan label trial (.tsv) | – |
-| 2 | Filter 8–30 Hz | Notch 50 Hz, bandpass 8–30 Hz, buang kanal rusak | Adin, Ninot |
-| 3 | Epoching | Memotong 0,5–3,5 detik setelah awal imajinasi, buang epoch dengan amplitudo ekstrem | Adin, Ninot |
-| 4 | Kontrol kualitas | Memeriksa label, kanal, C3/C4, dan jumlah epoch | – |
-| 5 | Analisis C3/C4 | Membandingkan daya mu dan beta di C3 dan C4 (teori kontralateral) | Galuh |
-| 6 | Ekstraksi fitur (CSP) | Filter spasial yang paling membedakan kiri dan kanan | Galuh |
-| 7 | Machine learning (LDA) | Klasifikasi kiri/kanan dari fitur CSP | – |
-| 8 | Cross-validation | Stratified k-fold berulang, CSP + LDA dilatih ulang di setiap fold | Farrasah |
-| 9 | Evaluasi | Metrik lengkap, ambang kebetulan, uji permutasi, pembanding | Farrasah |
-| 10 | Kesimpulan | Teks kesimpulan otomatis dari hasil semua tahap | – |
-| 11 | Rekap per pasien | Mengumpulkan hasil beberapa pasien | – |
+| Tahap | Nama | Isi |
+| --- | --- | --- |
+| 1 | Unggah data | Membaca sinyal EEG (.edf) dan label trial (.tsv) |
+| 2 | Filter 8–30 Hz | Notch 50 Hz, bandpass 8–30 Hz, buang kanal rusak |
+| 3 | Epoching | Memotong 0,5–3,5 detik setelah awal imajinasi, buang epoch dengan amplitudo ekstrem |
+| 4 | Kontrol kualitas | Memeriksa label, kanal, C3/C4, dan jumlah epoch |
+| 5 | Analisis C3/C4 | Membandingkan daya mu dan beta di C3 dan C4 (teori kontralateral) |
+| 6 | Ekstraksi fitur (CSP) | Filter spasial yang paling membedakan kiri dan kanan |
+| 7 | Machine learning (LDA) | Klasifikasi kiri/kanan dari fitur CSP |
+| 8 | Cross-validation | Stratified k-fold berulang, CSP + LDA dilatih ulang di setiap fold |
+| 9 | Evaluasi | Metrik lengkap, ambang kebetulan, uji permutasi, pembanding |
+| 10 | Kesimpulan | Teks kesimpulan otomatis dari hasil semua tahap |
+| 11 | Rekap per pasien | Mengumpulkan hasil beberapa pasien |
 
 Cara cepat: unggah data atau klik **Pakai data simulasi**, lalu klik **Jalankan semua tahap**.
 
